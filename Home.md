@@ -30,7 +30,7 @@ This is the container for the method. It has three attributes: _MethodVisibility
 The Operation class represents the different operations -  if clauses, while loops and assignments.
 
 **Assignment:**
-This class represents an assignment in our language. It has two attribute - _variableName_ and _variableValue_.
+This class represents an assignment in our language. It has two attributes - _variableName_ and _variableValue_.
 
 ##Structure:
 This metamodel represents the structure of our language. The structure metamodel has four classes:
