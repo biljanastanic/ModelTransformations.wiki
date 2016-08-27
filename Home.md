@@ -27,16 +27,16 @@ This class represents the while loop. It has one Body and one Condition.
 This is the container for the method. It has three attributes: _MethodVisibility_, _returnType_ and _methodName_. These attributes are explained in the structure section. The class contains zero or more Operations.
 
 **Operation:**
-The Operation class represents the different operations -  it can be: if clauses, while loops and assignments.
+The Operation class represents the different operations -  if clauses, while loops and assignments.
 
 **Assignment:**
-This class represents an assignment in our language. It has two _attributes_, _variableName_ and _variableValue_.
+This class represents an assignment in our language. It has two attribute - _variableName_ and _variableValue_.
 
 ##Structure:
 This metamodel represents the structure of our language. The structure metamodel has four classes:
 
 **Package:**
-The Package is composed by zero or more classes. This can be seen as a container similar to the package folder in Eclipse.
+The Package is composed by zero or more Classes. This can be seen as a container similar to the package folder in Eclipse.
 
 **Class:**
 This represents a class in our language. The Class have one attribute _Name_ which corresponds to the name of the class. The class can have zero or more abstract methods. The class can also have zero or more Attributes.
