@@ -45,7 +45,7 @@ This represents a class in our language. The Class have one attribute _Name_ whi
 This represents an attribute in our structure. All Attributes have a name, a type and a value.
 
 **AbstractMethod:**
-This represents an abstract method. The abstract method needs to have a method name, a return type like (int or String) and a method visibility (Public, Private etc..). The abstract method can have zero or more Attribute(s).
+This represents an abstract method. The abstract method needs to have a method name, a return type (int or String) and a method visibility (Public, Private etc..). The abstract method can have zero or more Attributes.
 
 #Transformations
 
