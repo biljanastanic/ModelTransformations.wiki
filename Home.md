@@ -17,10 +17,10 @@ Condition contains an expression in the form of a string.
 **Body:**
 This represents the actual body where the operations go.
 
-**If**
+**If:**
 The if class represents a if clause, it can have one or two "Body", one for the if and one for the else. It also contains a "Condition".
 
-**While**
+**While:**
 This class represents the while loop, it has one "Body" and one "Condition".
 
 **MethodFather:**
@@ -51,6 +51,7 @@ This represents an abstract method. The abstract method needs to have a method n
 
 ##M2M
 The model-to-model transformation takes one structure metamodel and one behavior metamodel. The models are then merged and an intermediate model is created. This model can then be used for creating everything that is necessary to be able to run the model-to-text transformation and get the executable code.
+
 First the user should create a behavior and structure model and create objects. Afterwards the user should run the transformation. The user should not forget to define a behavior and a structure model as input and let the output be default. After the transformation is done, the user should take the generated “SBTransformer.StructuralBehavior” model and put it in the model package of our M2T transformation ( mdh411.m2t.generator.project/src/model/... )
 Note: It is also necessary to change the path of the workflow.properties file to the new created model! Otherwise the default one will be used!
 
