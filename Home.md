@@ -18,7 +18,7 @@ Condition contains an expression in the form of a String.
 This represents the actual body where the operations go.
 
 **If:**
-The If class represents a _if_ clause, it can have one or two Bodys - one for the _if_ and one for the _else_. It also contains a "Condition".
+The If class represents a _if_ clause, it can have one or two Body(s) - one for the _if_ and one for the _else_. It also contains a "Condition".
 
 **While:**
 This class represents the while loop. It has one Body and one Condition.
@@ -39,13 +39,13 @@ This metamodel represents the structure of our language. The structure metamodel
 The Package is composed by zero or more classes. This can be seen as a container similar to the package folder in Eclipse.
 
 **Class:**
-This represents a class in our language. The Class have one attribute _Name_ which corresponds to the name of the class. The class can have zero or more abstract methods. The class can also have zero or more Attributes.
+This represents a class in our language. The Class have one attribute _Name_ which corresponds to the name of the class. The class can have zero or more abstract methods. The class can also have zero or more Attribute(s).
 
 **Attribute:**
 This represents an attribute in our structure. All Attributes have a name, a type and a value.
 
 **AbstractMethod:**
-This represents an abstract method. The abstract method needs to have a method name, a return type like (int or String) and a method visibility (Public, Private etc..). The abstract method can have zero or more Attributes.
+This represents an abstract method. The abstract method needs to have a method name, a return type like (int or String) and a method visibility (Public, Private etc..). The abstract method can have zero or more Attribute(s).
 
 #Transformations
 
